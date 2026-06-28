@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: svc2-container
-          image: kishoredevops0909/todo:1.0
+          image: kishoredevops0909/static:1
           ports:
-            - containerPort: 8000
+            - containerPort: 80
